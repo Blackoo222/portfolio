@@ -281,3 +281,150 @@ button { font: inherit; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+
+/* =========================================
+   TYPOGRAPHIE — AMÉLIORATION DE LA LISIBILITÉ
+========================================= */
+
+/* Texte général */
+body {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Navigation */
+.nav-links {
+  font-size: 13px;
+}
+
+/* Petits titres et catégories */
+.eyebrow {
+  font-size: 12px;
+}
+
+.project-category,
+.project-index,
+.experience-date,
+.education-year {
+  font-size: 11px;
+}
+
+/* Présentation */
+.hero-intro,
+.about-text {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.hero-meta {
+  font-size: 13px;
+}
+
+.hero-role {
+  font-size: 12px;
+}
+
+/* Expériences */
+.experience-main ul {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.experience-place,
+.education-item p {
+  font-size: 13px;
+}
+
+/* Projets */
+.project-description {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.project-card-content > strong {
+  font-size: 25px;
+}
+
+.project-open {
+  font-size: 12px;
+}
+
+/* Compétences */
+.skill-block p {
+  font-size: 14px;
+}
+
+.skill-block .tag-list span,
+.tag-list span {
+  font-size: 11px;
+}
+
+/* Formation */
+.education-item small {
+  font-size: 13px;
+}
+
+.education-item h3 {
+  font-size: 23px;
+}
+
+/* Langues */
+.language-list div {
+  font-size: 14px;
+}
+
+/* Contact */
+.contact-inner > p:not(.eyebrow) {
+  font-size: 15px;
+}
+
+.contact-details {
+  font-size: 13px;
+}
+
+/* Pied de page */
+.footer p,
+.footer-inner > a:last-child {
+  font-size: 12px;
+}
+
+/* Fenêtres des projets */
+.modal-description {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.modal-columns p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Boutons */
+.button,
+.text-link {
+  font-size: 13px;
+}
+
+/* Adaptation mobile */
+@media (max-width: 700px) {
+  body {
+    font-size: 15px;
+  }
+
+  .hero-intro,
+  .about-text {
+    font-size: 15px;
+  }
+
+  .experience-main ul,
+  .project-description,
+  .skill-block p {
+    font-size: 14px;
+  }
+
+  .nav-links {
+    font-size: 14px;
+  }
+}
+
